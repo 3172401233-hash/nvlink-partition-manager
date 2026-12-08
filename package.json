@@ -1,0 +1,13 @@
+{
+  "name": "nvlink-partition-manager",
+  "version": "1.0.0",
+  "description": "Validate NVLink partitions, rank peer sets, and communicator reconstruction.",
+  "type": "module",
+  "engines": {
+    "node": ">=24.16.0"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "UNLICENSED"
+}
